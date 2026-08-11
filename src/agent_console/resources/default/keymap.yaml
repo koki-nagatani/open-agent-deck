@@ -1,0 +1,66 @@
+keys:
+  # On macOS, prefer F13-F20 and modifier combinations. F21-F24 may be
+  # translated to ordinary navigation-key codes instead of distinct F-keys.
+  Shift+F13: view.diff
+  Shift+F14: agent.focus
+  Shift+F15: agent.view
+  Shift+F16: agent.terminal
+  Ctrl+F17: provider.model.select
+  Ctrl+F18: provider.reasoning.select
+
+controls:
+  agent_1:
+    key: F13
+    action: agent.select.1
+    disconnected_behavior: keyboard
+    led: {index: 4}
+  agent_2:
+    key: F14
+    action: agent.select.2
+    disconnected_behavior: keyboard
+    led: {index: 3}
+  agent_3:
+    key: F15
+    action: agent.select.3
+    disconnected_behavior: keyboard
+    led: {index: 2}
+  agent_4:
+    key: F16
+    action: agent.select.4
+    disconnected_behavior: keyboard
+    led: {index: 1}
+  agent_5:
+    key: F17
+    action: agent.select.5
+    disconnected_behavior: keyboard
+    led: {index: 0}
+  decision_confirm:
+    key: F20
+    action: decision.confirm
+    disconnected_behavior: no_op
+    led:
+      index: 17
+      available_color: "#00ff00"
+      feedback_color: "#00ff00"
+      feedback_duration_ms: 300
+  decision_back:
+    key: F19
+    action: decision.back
+    disconnected_behavior: no_op
+    led:
+      index: 18
+      available_color: "#ff0000"
+      feedback_color: "#ff0000"
+      feedback_duration_ms: 300
+  decision_mode:
+    key: F18
+    action: decision.mode.toggle
+    disconnected_behavior: no_op
+    led:
+      index: 19
+      available_color: "#ffaa00"
+      feedback_color: "#ffaa00"
+      feedback_duration_ms: 300
+
+# Add hardware-specific macOS virtual keycodes discovered with --show-keycodes.
+macos_keycodes: {}

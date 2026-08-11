@@ -1,0 +1,9 @@
+from typing import Protocol
+
+
+class BridgeReporter(Protocol):
+    def started(self) -> None: ...
+
+    def rejected(self, key: str, error: ValueError) -> None: ...
+
+    def stopped(self) -> None: ...

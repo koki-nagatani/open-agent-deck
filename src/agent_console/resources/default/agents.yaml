@@ -1,0 +1,32 @@
+agents:
+  1:
+    provider: codex
+    project_path: .
+    tmux_session: agent-1
+  2:
+    provider: null
+  3:
+    provider: claude
+    project_path: .
+    tmux_session: agent-3
+  4:
+    provider: null
+  5:
+    provider: null
+
+notifications:
+  sound:
+    enabled: true
+    completed: /System/Library/Sounds/Glass.aiff
+
+device:
+  raw_hid:
+    enabled: false
+    vendor_id: 0x8884
+    product_id: 0x0908
+    usage_page: 0xFF60
+    usage_id: 0x0061
+    serial_number: null
+
+terminal:
+  application: terminal

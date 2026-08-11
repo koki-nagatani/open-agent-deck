@@ -1,0 +1,28 @@
+agents:
+  1:
+    provider: null
+  2:
+    provider: null
+  3:
+    provider: null
+  4:
+    provider: null
+  5:
+    provider: null
+
+notifications:
+  sound:
+    enabled: true
+    completed: /System/Library/Sounds/Glass.aiff
+
+device:
+  raw_hid:
+    enabled: false
+    vendor_id: 0x8884
+    product_id: 0x0908
+    usage_page: 0xFF60
+    usage_id: 0x0061
+    serial_number: null
+
+terminal:
+  application: terminal

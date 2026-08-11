@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Agent Deck"
+  short_description: "Review Open Agent Deck changes before commit"
+  default_prompt: "Use $review-agent-deck to review the current changes before commit."
